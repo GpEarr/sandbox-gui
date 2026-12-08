@@ -1,0 +1,18 @@
+{
+  "extraKnownMarketplaces": {
+    "deepscannerr": {
+      "source": {
+        "source": "github",
+        "repo": "GpEarr/DeepScannerr",
+        "ref": "develop",
+        "sparsePaths": [
+          ".claude-plugin",
+          "plugins"
+        ]
+      }
+    }
+  },
+  "enabledPlugins": {
+    "spec-driven@deepscannerr": true
+  }
+}
